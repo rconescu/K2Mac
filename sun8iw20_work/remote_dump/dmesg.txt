@@ -1,0 +1,152 @@
+[795845.247053] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[796354.473185] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[796420.040961] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[797011.658418] disp_al_manager_apply ouput_type:0
+[797011.658842] [DISP] lcd_clk_config,line:777:
+[797011.658853] disp 0, clk: pll(450000000),clk(450000000),dclk(25000000) dsi_rate(450000000)
+[797011.658853]      clk real:pll(444000000),clk(444000000),dclk(24666666) dsi_rate(0)
+[797011.658956] gc9503cv power on.
+[797011.909962] gc9503cv_spi_init
+[797086.095214] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[797195.705205] gc9503cv power off.
+[797276.703537] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 224
+[797276.798398] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 224
+[797560.140649] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[797681.178731] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[797778.766910] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[797864.490606] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[798175.471843] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[798482.876926] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[798922.607692] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[799118.688052] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[799665.202982] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[800692.593967] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[800694.027593] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[800876.737104] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 225
+[800876.739572] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 225
+[801254.133975] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[802731.502190] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[802898.213695] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[803113.768442] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[803200.297298] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[803663.355970] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[804476.939762] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 226
+[804476.942801] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 226
+[807103.627820] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[807379.165830] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[808077.061031] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 227
+[808077.064344] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 227
+[808973.165097] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[809042.609055] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[809517.222872] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[809598.130901] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[810365.600270] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[811361.264693] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[811601.498093] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[811677.162754] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 228
+[811677.170708] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 228
+[812928.211291] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[813803.106383] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[814078.883580] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[815277.234792] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 229
+[815277.239155] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 229
+[815724.175334] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[815869.992302] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[816415.486263] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[817734.763852] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[818545.058491] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[818877.353659] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 230
+[818877.356176] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 230
+[819583.992143] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[819628.837163] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[820813.005055] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[820877.629723] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[820941.825754] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[821629.242533] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[822349.197498] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[822385.698202] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[822477.467168] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 231
+[822477.470557] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 231
+[823082.213178] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[823870.907466] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[824140.222686] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[824174.836726] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[824396.021010] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[826038.026810] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[826077.578554] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 232
+[826077.581037] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 232
+[826332.427789] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[826495.235451] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[826631.849037] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[826735.910157] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[827328.399697] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[827505.964055] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[827517.835633] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[828790.569172] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[828886.623776] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[829408.765276] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[829677.691520] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 233
+[829677.694031] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 233
+[830122.094454] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[831476.365667] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[833277.900982] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 234
+[833277.904049] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 234
+[834039.860291] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[834639.626880] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[834909.270321] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[835120.195810] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[836486.277938] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[836877.918047] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 235
+[836877.923748] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 235
+[836878.340695] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[837525.703706] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[837929.981316] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[839157.310077] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[840074.164029] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[840478.142184] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 236
+[840478.144675] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 236
+[841504.606811] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[843103.602451] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[843880.861411] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[844078.157530] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 237
+[844078.161204] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 237
+[844689.345208] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[844707.718135] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[847678.279132] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 238
+[847678.281769] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 238
+[847759.352619] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[848845.358668] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[850617.906796] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[851278.403904] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 239
+[851278.407179] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 239
+[851723.023581] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[851945.367759] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[852621.071187] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[852914.769423] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[854652.621183] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[854692.964889] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[854878.524690] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 240
+[854878.528431] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 240
+[855314.256748] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[856983.386271] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[857787.940426] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[858463.993491] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[858478.747303] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 241
+[858478.749847] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 241
+[858894.157969] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[859245.007739] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[861056.488377] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[861110.249057] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[862078.766739] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 242
+[862078.769516] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 242
+[862374.387496] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[862511.815105] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[863141.068372] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[863501.523194] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[864466.441209] sunxi-rtc 7090000.rtc: Warning: Using internal RC 16M clock source. Time may be inaccurate!
+[865678.888037] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 243
+[865678.891007] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 243
+[866885.373386] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[867245.948821] sunxi-mmc 4021000.sdmmc: smc 1 p1 err, cmd 52, RTO !!
+[869279.007282] ETHER_TYPE_802_1X[wlan0] [RX]: ver 2, type 3, replay 244
+[869279.009802] ETHER_TYPE_802_1X[wlan0] [TX]: ver 1, type 3, replay 244

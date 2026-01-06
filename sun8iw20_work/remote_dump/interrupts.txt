@@ -1,0 +1,38 @@
+           CPU0       CPU1       
+ 17:          0          0     GIC-0  29 Level     arch_timer
+ 18:  444421320  365841010     GIC-0  30 Level     arch_timer
+ 21:          0          0     GIC-0  91 Level     timer@2050000
+ 24:          0          0     GIC-0  96 Level     2010000.iommu
+ 25:          0          0     GIC-0 176 Level     7090000.rtc
+ 26:          0          0     GIC-0  82 Level     3002000.dma-controller
+ 34:        114          0     GIC-0  34 Level     uart0
+ 35:   21844994          0     GIC-0  36 Level     uart2
+ 36:    7325437          0     GIC-0  37 Level     uart3
+ 38:    1659839          0     GIC-0  39 Level     uart5
+ 41:          0          0     GIC-0  78 Level     4500000.eth
+ 42:   80401967          0     GIC-0  74 Level     mmc2
+ 43:   37579257          0     GIC-0  73 Level     mmc1
+ 44:       5408          0     GIC-0  98 Level     cedar_dev
+ 45:      27807          0     GIC-0  42 Level     2502400.twi
+ 46:      56072          0     GIC-0  44 Level     2502c00.twi
+ 47:          0          0     GIC-0 120 Level     5400000.deinterlace
+ 48:       1889          0     GIC-0 121 Level     5410000.g2d
+ 49:     475611          0     GIC-0 122 Level   
+ 52:          0          0     GIC-0  32 Level     3003000.msgbox
+ 53:          0          0     GIC-0 155 Level     3003000.msgbox
+ 54:          0          0     GIC-0 162 Level     3003000.msgbox
+ 56: 2659383287          0     GIC-0  62 Level     ehci_hcd:usb3
+ 57:          0          0     GIC-0  63 Level     ohci_hcd:usb4
+ 58:      99129          0     GIC-0  65 Level     ehci_hcd:usb1
+ 59:          0          0     GIC-0  66 Level     ohci_hcd:usb2
+171:       2650          7  sunxi_pio_edge 111 Edge      PA3_EINT
+227:          1          0  sunxi_pio_edge 167 Edge      usb_id
+230:    2668185          0  sunxi_pio_level 170 Level     bcmsdh_sdmmc
+IPI0:          0          0  CPU wakeup interrupts
+IPI1:          0          0  Timer broadcast interrupts
+IPI2:   62068038  180296930  Rescheduling interrupts
+IPI3:      83764       7341  Function call interrupts
+IPI4:          0          0  CPU stop interrupts
+IPI5:      48448        130  IRQ work interrupts
+IPI6:          0          0  completion interrupts
+Err:          0
