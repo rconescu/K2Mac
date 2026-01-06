@@ -1,1 +1,27 @@
 output/
+
+# Generated / extracted firmware artifacts
+artifacts/
+output/
+**/*.img
+**/*.bin
+**/*.dtb
+**/*.dtbo
+**/*.cpio
+**/*.cpio.gz
+**/*.zimg
+**/*.zImage
+**/*.uimage
+**/*.itb
+**/*.map
+**/*.sym
+**/*.srec
+**/*.o
+**/*.a
+
+# Build dirs
+build/
+out/
+dist/
+.tmp/
+.DS_Store
